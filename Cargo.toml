@@ -1,0 +1,14 @@
+[package]
+name = "anytime-valid"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Anytime-valid inference: e-values, e-processes and confidence sequences with Ville guarantees; peek-proof sequential testing"
+repository = "https://github.com/SuperInstance/anytime-valid"
+homepage = "https://github.com/SuperInstance/anytime-valid"
+documentation = "https://docs.rs/anytime-valid"
+keywords = ["statistics","e-values","sequential-testing","confidence-sequence"]
+categories = ["science","algorithms"]
+readme = "README.md"
+
+[dependencies]
