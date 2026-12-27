@@ -7,7 +7,7 @@
 - **Merging**: averages of e-values are e-values under arbitrary dependence (`EValue::merge_average`); products of sequential e-values are e-processes.
 - **Confidence sequences**: Hoeffding CS via α-spending over epochs; interval covers the mean at all t simultaneously with probability ≥1−α. Conservative constants, documented — the honest direction.
 
-## Worked example (measured, ProArt)
+## Worked example (measured, ProArt + Thor identical)
 ```
 Bernoulli p=0.65 vs H0 p0=0.5 (seeded): t=100 e=0.62, t=200 e=47.35, t=300 e=10398 (rejects at alpha=0.01), t=400 e=2.81e6. Ville type-I simulation (peek every obs, stop on reject, alpha=0.05, 400 trials) within bound in tests.
 ```
